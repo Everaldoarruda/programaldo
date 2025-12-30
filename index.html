@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ProgramAldo</title>
+
+    <!-- Tailwind CSS (Estilização) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+            /* Fundo cinza muito suave */
+        }
+
+        /* Animação suave de entrada */
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Classes de delay para animação em cascata */
+        .delay-100 {
+            animation-delay: 100ms;
+        }
+
+        .delay-200 {
+            animation-delay: 200ms;
+        }
+
+        .delay-300 {
+            animation-delay: 300ms;
+        }
+
+        .delay-400 {
+            animation-delay: 400ms;
+        }
+
+        .delay-500 {
+            animation-delay: 500ms;
+        }
+
+        .delay-600 {
+            animation-delay: 600ms;
+        }
+
+        .delay-700 {
+            animation-delay: 700ms;
+        }
+
+        /* Efeito de brilho sutil no hover */
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col items-center justify-center p-6 text-slate-800 relative overflow-hidden">
+
+    <!-- Elementos decorativos de fundo (Minimalista) -->
+    <div class="absolute top-0 left-0 w-full h-64 bg-gradient-to-b from-slate-200 to-transparent -z-10 opacity-50">
+    </div>
+
+    <!-- Container Principal -->
+    <main class="w-full max-w-md mx-auto text-center fade-in-up">
+
+        <!-- Área da Foto -->
+        <div class="mb-6 relative inline-block">
+            <div class="w-32 h-32 sm:w-40 sm:h-40 mx-auto rounded-full p-1 bg-white shadow-lg">
+                <!-- 
+                   DICA: Substitua o 'src' abaixo pela URL da sua foto real.
+                   Pode ser uma foto sua com a família conforme solicitado.
+                -->
+                <img src="img/profile.jpg" alt="Foto de Perfil"
+                    class="w-full h-full rounded-full object-cover border-2 border-slate-100"
+                    onerror="this.src='https://via.placeholder.com/150?text=Sua+Foto'">
+            </div>
+            <!-- Ícone de verificado (opcional, dá um toque profissional) -->
+            <div
+                class="absolute bottom-2 right-2 sm:right-4 bg-blue-500 text-white rounded-full w-8 h-8 flex items-center justify-center border-4 border-white text-xs shadow-sm">
+                <i class="fas fa-check"></i>
+            </div>
+        </div>
+
+        <!-- Título e Bio -->
+        <div class="mb-8 fade-in-up delay-100">
+            <h1 class="text-2xl font-bold text-slate-900 mb-2">@programAldo</h1>
+            <p class="text-slate-500 font-light text-sm sm:text-base px-4">
+                💻 Dev, Marido e Pai (tentando dar conta)<br>
+                Códigos, família sem filtro <br>
+
+            </p>
+        </div>
+
+        <!-- Lista de Links -->
+        <div class="space-y-4 w-full px-2 fade-in-up delay-200">
+
+            <!-- Botão WhatsApp -->
+            <a href="https://wa.me/+558196978550?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20gostaria%20de%20entrar%20em%20contato."
+                target="_blank"
+                class="group flex items-center justify-between w-full bg-white hover:bg-[#25D366] text-slate-700 hover:text-white border border-slate-200 hover:border-[#25D366] py-4 px-6 rounded-xl transition-all duration-300 btn-hover">
+                <div class="flex items-center gap-4">
+                    <span class="text-2xl w-8 text-center group-hover:text-white text-[#25D366] transition-colors">
+                        <i class="fab fa-whatsapp"></i>
+                    </span>
+                    <span class="font-medium text-lg">WhatsApp</span>
+                </div>
+                <i class="fas fa-chevron-right text-sm opacity-50 group-hover:opacity-100"></i>
+            </a>
+
+            <!-- Botão Instagram (Opção de ir para o perfil ou um post específico) -->
+            <a href="https://instagram.com/programaldo" target="_blank"
+                class="group flex items-center justify-between w-full bg-white hover:bg-gradient-to-r hover:from-purple-500 hover:via-pink-500 hover:to-orange-500 text-slate-700 hover:text-white border border-slate-200 hover:border-pink-500 py-4 px-6 rounded-xl transition-all duration-300 btn-hover delay-400">
+                <div class="flex items-center gap-4">
+                    <span class="text-2xl w-8 text-center group-hover:text-white text-pink-600 transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </span>
+                    <span class="font-medium text-lg">Instagram</span>
+                </div>
+                <i class="fas fa-chevron-right text-sm opacity-50 group-hover:opacity-100"></i>
+            </a>
+            <!-- Botão YouTube -->
+            <a href="https://youtube.com/@programaldo" target="_blank"
+                class="group flex items-center justify-between w-full bg-white hover:bg-[#FF0000] text-slate-700 hover:text-white border border-slate-200 hover:border-[#FF0000] py-4 px-6 rounded-xl transition-all duration-300 btn-hover delay-600">
+                <div class="flex items-center gap-4">
+                    <span class="text-2xl w-8 text-center group-hover:text-white text-[#FF0000] transition-colors">
+                        <i class="fab fa-youtube"></i>
+                    </span>
+                    <span class="font-medium text-lg">YouTube</span>
+                </div>
+                <i class="fas fa-chevron-right text-sm opacity-50 group-hover:opacity-100"></i>
+            </a>
+
+
+            <!-- Botão LinkedIn -->
+            <a href="https://linkedin.com/in/everaldoarruda" target="_blank"
+                class="group flex items-center justify-between w-full bg-white hover:bg-[#0077b5] text-slate-700 hover:text-white border border-slate-200 hover:border-[#0077b5] py-4 px-6 rounded-xl transition-all duration-300 btn-hover delay-300">
+                <div class="flex items-center gap-4">
+                    <span class="text-2xl w-8 text-center group-hover:text-white text-[#0077b5] transition-colors">
+                        <i class="fab fa-linkedin"></i>
+                    </span>
+                    <span class="font-medium text-lg">LinkedIn</span>
+                </div>
+                <i class="fas fa-chevron-right text-sm opacity-50 group-hover:opacity-100"></i>
+            </a>
+
+
+            <!-- Botão GitHub -->
+            <a href="https://github.com/Everaldoarruda" target="_blank"
+                class="group flex items-center justify-between w-full bg-white hover:bg-slate-900 text-slate-700 hover:text-white border border-slate-200 hover:border-slate-900 py-4 px-6 rounded-xl transition-all duration-300 btn-hover delay-500">
+                <div class="flex items-center gap-4">
+                    <span class="text-2xl w-8 text-center group-hover:text-white text-slate-900 transition-colors">
+                        <i class="fab fa-github"></i>
+                    </span>
+                    <span class="font-medium text-lg">GitHub</span>
+                </div>
+                <i class="fas fa-chevron-right text-sm opacity-50 group-hover:opacity-100"></i>
+            </a>
+
+
+            <!-- Botão Shopee -->
+            <a href="#" target="_blank"
+                class="group flex items-center justify-between w-full bg-white hover:bg-[#EE4D2D] text-slate-700 hover:text-white border border-slate-200 hover:border-[#EE4D2D] py-4 px-6 rounded-xl transition-all duration-300 btn-hover delay-700">
+                <div class="flex items-center gap-4">
+                    <span class="text-2xl w-8 text-center group-hover:text-white text-[#EE4D2D] transition-colors">
+                        <i class="fas fa-shopping-bag"></i>
+                    </span>
+                    <span class="font-medium text-lg">Shopee</span>
+                </div>
+                <i class="fas fa-chevron-right text-sm opacity-50 group-hover:opacity-100"></i>
+            </a>
+
+            <!-- Botão Extra (E-mail ou Site) -->
+            <a href="mailto:dev.ejmarf@gmail.com"
+                class="group flex items-center justify-between w-full bg-white hover:bg-slate-800 text-slate-700 hover:text-white border border-slate-200 hover:border-slate-800 py-4 px-6 rounded-xl transition-all duration-300 btn-hover delay-400">
+                <div class="flex items-center gap-4">
+                    <span class="text-2xl w-8 text-center group-hover:text-white text-slate-600 transition-colors">
+                        <i class="fas fa-envelope"></i>
+                    </span>
+                    <span class="font-medium text-lg">Entrar em Contato</span>
+                </div>
+                <i class="fas fa-chevron-right text-sm opacity-50 group-hover:opacity-100"></i>
+            </a>
+
+        </div>
+
+        <!-- Rodapé -->
+        <footer class="mt-12 text-slate-400 text-xs font-light fade-in-up delay-400">
+            <p>&copy; 2024 Todos os direitos reservados a @programaldo.</p>
+        </footer>
+
+    </main>
+
+    <!-- Script para garantir que ícones carreguem suavemente -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log("Página carregada com sucesso!");
+        });
+    </script>
+</body>
+
+</html>
